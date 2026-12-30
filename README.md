@@ -1,19 +1,47 @@
+<div align="center">
+
 # Hi, I'm Stanislav 👋
 
-I'm a C#/.NET developer. I also build open-source tools for JetBrains IDEs and macOS.
+### C# / .NET Developer
 
-## Main stack
+I build practical software and tools for everyday workflows.
 
-C# · .NET
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-## Selected projects
+</div>
 
-### [Azure DevOps Community](https://github.com/Bayrakovsky/azure-devops-intellij)
-A community-maintained plugin for JetBrains IDEs with Azure DevOps and TFS support, including Git and TFVC.
+---
 
-[JetBrains Marketplace](https://plugins.jetbrains.com/plugin/32811-azure-devops-community)
+## 👨‍💻 About me
 
-### [KeenSwitch](https://github.com/Bayrakovsky/KeenSwitch)
-A Swift macOS menu bar app for switching routing policies on Keenetic routers.
+- 💻 My primary stack is **C# and .NET**
+- 🔌 I maintain a community plugin for Azure DevOps in JetBrains IDEs
+- 🛠️ I also build small tools for macOS
 
-Issues and feature requests are welcome in the project repositories.
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 Azure DevOps Community</h3>
+      <p>Azure DevOps and TFS workflows for JetBrains IDEs, including Git and TFVC.</p>
+      <a href="https://github.com/Bayrakovsky/azure-devops-intellij">Source code</a>
+      ·
+      <a href="https://plugins.jetbrains.com/plugin/32811-azure-devops-community">JetBrains Marketplace</a>
+      <br><br>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍏 KeenSwitch</h3>
+      <p>A macOS menu bar app for switching routing policies on Keenetic routers.</p>
+      <a href="https://github.com/Bayrakovsky/KeenSwitch">Source code</a>
+      <br><br>
+      <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+    </td>
+  </tr>
+</table>
+
+---
+
+<sub>Issues and feature requests are welcome in the project repositories.</sub>
