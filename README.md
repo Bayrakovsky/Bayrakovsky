@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Stanislav 👋
+## Hi, I'm Stanislav 👋
 
-### C# / .NET Developer
+#### C# / .NET Developer
 
 I build practical software and tools for everyday workflows.
 
@@ -13,7 +13,7 @@ I build practical software and tools for everyday workflows.
 
 ---
 
-## 👨‍💻 About me
+#### 👨‍💻 About me
 
 - 💻 My primary stack is **C# and .NET**
 - 🔌 I maintain a community plugin for Azure DevOps in JetBrains IDEs
